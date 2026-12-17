@@ -1,0 +1,3 @@
+interface:
+  display_name: "Terra Subagent"
+  short_description: "Dispatch tasks in Terra and handle results in the original chat"

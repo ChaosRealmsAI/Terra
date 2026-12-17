@@ -1,0 +1,155 @@
+/* Keep the message row transparent. Every AI answer, including a progress
+   update, owns one bubble that grows in place while text streams in. */
+.mobile {
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --mint: var(--green);
+}
+.assistant {
+  min-width: 0;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.assistant .bothead {
+  padding-inline-start: 2px;
+  font-size: 13px;
+  color: #c6cfdf;
+  gap: 6px;
+  min-height: 21px;
+}
+.assistant .bothead .ic {
+  width: 18px;
+  height: 18px;
+}
+.answer-progress {
+  font-size: 11px;
+  font-weight: 450;
+  color: var(--muted);
+}
+.assistant-bubble {
+  color: #eff1f8;
+  font-size: 16px;
+  line-height: 1.62;
+  border-radius: 17px 17px 17px 5px;
+  box-shadow:
+    inset 0 1px 0 #ffffff09,
+    0 2px 4px #0002;
+  background: #22252e;
+  padding: 10px 14px;
+  min-width: 0;
+  max-width: min(96%, 650px);
+}
+.assistant-bubble .md {
+  overflow-wrap: anywhere;
+  white-space: normal;
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-touch-callout: default;
+}
+.assistant-bubble .md :is(h1, h2, h3, h4, h5, h6) {
+  font-weight: 640;
+  line-height: 1.48;
+}
+.assistant-bubble .md h1 {
+  font-size: 1.18em;
+}
+.assistant-bubble .md h2 {
+  font-size: 1.1em;
+}
+.assistant-bubble .md p {
+  color: inherit;
+  font: inherit;
+}
+.assistant-bubble .md :is(ol, ul) {
+  padding-inline-start: 1.35em;
+}
+.assistant-bubble .md :is(pre, table) {
+  -webkit-text-size-adjust: 100%;
+}
+.assistant-bubble .md-table,
+.assistant-bubble .md-code pre {
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+.assistant-bubble .md-code header {
+  min-height: 40px;
+  padding-block: 0;
+}
+.assistant-bubble .md-code button {
+  min-height: 38px;
+  padding-inline: 6px;
+}
+.assistant-bubble .md-code button,
+.copy-markdown {
+  user-select: none;
+  -webkit-user-select: none;
+}
+.assistant-bubble .md-code pre {
+  font-size: 13px;
+  line-height: 1.58;
+  padding: 11px 12px;
+}
+.assistant-bubble .expand-text {
+  margin-top: 7px;
+  min-height: 36px;
+}
+.assistant-bubble .expand-text .flip {
+  transform: rotate(180deg);
+}
+.assistant-bubble > small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.assistant-bubble[data-streaming='true'] {
+  box-shadow:
+    inset 3px 0 #789afd,
+    inset 0 1px 0 #ffffff0b;
+}
+.answer-meta {
+  padding-inline-start: 4px;
+  color: #929bb1;
+  font-size: 11.5px;
+  min-height: 18px;
+  gap: 4px;
+}
+.copy-markdown {
+  min-width: 38px;
+  min-height: 36px;
+  margin-block: -8px;
+  color: #9ca7be;
+  font-size: 12px;
+}
+.copy-markdown .ic {
+  width: 15px;
+  height: 15px;
+}
+.answer-meta .copy-markdown:active,
+.copy-markdown:has(span) {
+  color: var(--green);
+}
+.task-output .task-chat + .task-chat {
+  margin-top: 15px;
+}
+.task-output .assistant-bubble {
+  font-size: 14px;
+  max-width: 100%;
+  background: #272b36;
+  padding: 10px 12px;
+}
+.task-output .assistant-bubble .md-code pre {
+  font-size: 12px;
+}
+@media (max-width: 365px) {
+  .timeline .real-log {
+    padding-inline: 13px;
+  }
+  .assistant-bubble {
+    padding: 10px 12px;
+    max-width: 97%;
+  }
+}

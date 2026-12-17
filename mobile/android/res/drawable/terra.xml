@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="64" android:viewportHeight="64">
+    <!-- The Terra desktop mark, fitted to an Android launcher mask. -->
+    <group android:translateX="12" android:translateY="12"
+        android:rotation="-33" android:pivotX="20" android:pivotY="20">
+        <path android:pathData="M20,5.7a14.3,14.3 0,1 1,0 28.6a14.3,14.3 0,1 1,0 -28.6Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:startX="10" android:startY="6" android:endX="29" android:endY="34">
+                    <item android:offset="0" android:color="#E1EFFF"/>
+                    <item android:offset="0.27" android:color="#90B4FF"/>
+                    <item android:offset="0.62" android:color="#6185FF"/>
+                    <item android:offset="1" android:color="#7454E8"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:fillColor="@color/icon_background" android:pathData="M5.7,18.5C1.7,22 38.2,22 34.3,18.5L34.3,22.6C27,26 13,26 5.7,22.6Z"/>
+        <path android:fillColor="#DAE6FF"
+            android:pathData="M6.25,15.3C2.5,16.45 0.55,17.92 0.55,19.8c0,3.32 7.78,6.08 19.45,6.08s19.45,-2.76 19.45,-6.08c0,-1.88 -1.95,-3.35 -5.7,-4.5l0.59,2.72c1.49,0.53 2.41,1.13 2.41,1.78 0,1.54 -7.7,3.28 -16.75,3.28S3.25,21.34 3.25,19.8c0,-0.65 0.92,-1.25 2.41,-1.78Z"/>
+    </group>
+</vector>

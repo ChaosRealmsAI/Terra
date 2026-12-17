@@ -1,0 +1,58 @@
+/* Keep heading levels at the chat's type size. Lists and paragraphs have a compact rhythm. */
+.md{color:inherit;font:inherit;overflow-wrap:anywhere;min-width:0;max-width:100%;word-break:normal}
+.md :is(h1,h2,h3,h4,h5,h6,p,ul,ol,blockquote,pre,hr){margin:0}
+.md :is(h1,h2,h3,h4,h5,h6){font:inherit;font-weight:630;letter-spacing:.01em;color:#fbfbff;line-height:1.58}
+.md :is(h1,h2){font-weight:660}
+.md :is(h5,h6){font-weight:580;color:#d3d9ef}
+.md>:not(:first-child){margin-top:8px}
+.md>:is(h1,h2,h3,h4,h5,h6):not(:first-child){margin-top:14px}
+.md>:is(h1,h2,h3,h4,h5,h6)+*{margin-top:5px}
+.md strong{color:#fafbff;font-weight:610}
+.md em{color:#d4d8e8}
+.md s{color:#aaaebf}
+.md a{color:#9bb8ff;text-decoration:underline;text-decoration-color:#84a6f06b;text-underline-offset:3px}
+.md a:hover{color:#c3d4ff;text-decoration-color:currentColor}
+.md a:focus-visible{outline:2px solid var(--blue);border-radius:2px}
+.md :is(ul,ol){padding-inline-start:1.36em}
+.md :is(ul,ol) :is(ul,ol){margin-top:3px}
+.md li{padding-left:2px}
+.md li::marker{color:#9db4f4;font-size:.9em;font-weight:500}
+.md li+li,.md li>p+p{margin-top:3px}
+.md .md-task{list-style:none;position:relative}
+.md-check{position:absolute;left:-1.3em;top:.39em;width:.97em;height:.97em;display:flex;align-items:center;justify-content:center;color:#68e9bc;border:1px solid #858ea8;border-radius:4px}
+.md-check.checked{background:#56d3aa20;border-color:#6be4bf77}
+.md-check .icon{width:1em;height:1em;stroke-width:2.5}
+.md blockquote{padding:6px 11px;border-radius:2px 7px 7px 2px;background:#90acff0b;border-left:2px solid #89a4fa;color:#b6c1d9;font-size:.96em}
+.md hr{border:none;border-top:1px solid #ffffff1f;margin-block:11px}
+.md>code,.md :not(pre)>code{font: .88em/1.45 var(--mono);background:#abbbff13;color:#c6d4ff;border:1px solid #acb4da1c;border-radius:5px;padding:1px 5px;white-space:break-spaces;overflow-wrap:anywhere}
+.md .md-image{display:inline-flex;align-items:center;gap:5px;font-size:.95em;color:#bfc9e0}
+.md .md-image .icon{width:15px;height:15px}
+.md-table,.md-code{overflow:auto;max-width:100%;min-width:0;border:1px solid #ffffff17;border-radius:10px;background:#14151b;overscroll-behavior-inline:contain}
+.md-table{background:#12141a55}
+.md table{width:100%;min-width:max-content;text-align:left;border-spacing:0;font-size:.92em;line-height:1.5;font-variant-numeric:tabular-nums}
+.md th,.md td{padding:7px 12px;font-weight:430;color:#d2d7e6;max-width:21em;white-space:normal;overflow-wrap:anywhere}
+.md th{background:#ffffff08;color:#e8ebf9;font-weight:550}
+.md th+th,.md td+td{border-left:1px solid #ffffff0c}
+.md td{border-top:1px solid #ffffff10}
+.md tbody tr:hover{background:#ffffff05}
+.md-code{overflow:hidden}
+.md-code header{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #ffffff0e;padding:5px 8px 5px 12px;background:#ffffff04;color:#acb3c8;font-size:12px}
+.md-code button,.copy-prompt,.md-foot button{color:#acb3c8;gap:5px;white-space:nowrap;font-size:12px;line-height:1.6;border-radius:5px;padding:2px 5px}
+.md-code button:hover,.copy-prompt:hover,.md-foot button:hover{background:#ffffff0b;color:white}
+.md-code .icon,.copy-prompt .icon,.md-foot button .icon{width:14px;height:14px}
+.md-code pre{padding:11px 13px;max-width:100%;overflow:auto;font: .87em/1.65 var(--mono);color:#dce1f0;tab-size:2;white-space:pre;overscroll-behavior-inline:contain}
+.md pre code{display:block;white-space:pre;font:inherit;min-width:max-content}
+.md-code :is(.hljs-string,.hljs-regexp,.hljs-addition){color:#9bdcb9}
+.md-code :is(.hljs-attr,.hljs-attribute,.hljs-property,.hljs-built_in,.hljs-name,.hljs-variable){color:#91c8ff}
+.md-code :is(.hljs-keyword,.hljs-selector-tag,.hljs-tag,.hljs-literal){color:#d2a2fa}
+.md-code :is(.hljs-number,.hljs-symbol,.hljs-type){color:#f0b888}
+.md-code :is(.hljs-title,.hljs-function,.hljs-params){color:#bfd1ff}
+.md-code :is(.hljs-meta,.hljs-comment){color:#929aaf}
+.md-code .hljs-deletion{color:#ff9d9d}
+.md-code button.copied{color:var(--mint)}
+.md-code header .truncate{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.md-code header button{flex:none}
+.md-code pre,.md-table{overscroll-behavior-x:contain}
+@media(max-width:760px){
+  .md-code pre{font-size:12px}.md td,.md th{padding:6px 9px}
+}

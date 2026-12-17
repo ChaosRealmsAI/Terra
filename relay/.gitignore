@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.terra-blocks.json*
+.env*
+*.pem
+*.key
+coverage/

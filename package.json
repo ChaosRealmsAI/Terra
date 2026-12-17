@@ -1,0 +1,15 @@
+{
+  "name": "terra-desktop",
+  "version": "0.7.0",
+  "private": true,
+  "scripts": {
+    "build": "node desktop/build.mjs",
+    "check:public": "node scripts/check-public.mjs",
+    "test:ui": "npm run build && node tests/product-ui.mjs",
+    "build:mac": "scripts/build-mac.sh",
+    "test": "node desktop/build.mjs && cargo test --manifest-path src-tauri/Cargo.toml --release --lib"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

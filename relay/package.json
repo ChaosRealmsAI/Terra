@@ -1,0 +1,27 @@
+{
+  "name": "terra-relay",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "init": "node server/init.js",
+    "init:worker": "node server/init.js --worker",
+    "profile": "node server/profile.js",
+    "start": "node server/start.js",
+    "test": "node --test tests/*.test.js",
+    "test:ui": "node tests/ui.mjs",
+    "test:worker": "node tests/worker.mjs",
+    "test:deployed": "node tests/deployed.mjs",
+    "bundle": "node server/bundle.js"
+  },
+  "dependencies": {
+    "ws": "8.23.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "miniflare": "4.20260722.0"
+  }
+}

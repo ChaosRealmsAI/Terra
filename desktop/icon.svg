@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="hull" x1=".16" y1="0" x2=".8" y2="1"><stop stop-color="#e1efff"/><stop offset=".27" stop-color="#90b4ff"/><stop offset=".62" stop-color="#6185ff"/><stop offset="1" stop-color="#7454e8"/></linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2=".88" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#d6e1ff"/><stop offset="1" stop-color="#90b7ff"/></linearGradient>
+  <symbol id="terra" viewBox="0 0 40 40">
+    <g transform="rotate(-33 20 20)">
+      <circle cx="20" cy="20" r="14.3" fill="url(#hull)"/>
+      <path d="M5.7 18.5C1.7 22 38.2 22 34.3 18.5L34.3 22.6C27 26 13 26 5.7 22.6Z" fill="#111216"/>
+      <path d="M6.25 15.3C2.5 16.45.55 17.92.55 19.8c0 3.32 7.78 6.08 19.45 6.08s19.45-2.76 19.45-6.08c0-1.88-1.95-3.35-5.7-4.5l.59 2.72c1.49.53 2.41 1.13 2.41 1.78 0 1.54-7.7 3.28-16.75 3.28S3.25 21.34 3.25 19.8c0-.65.92-1.25 2.41-1.78Z" fill="url(#ring)"/>
+    </g>
+  </symbol>
+  <linearGradient id="space" x2=".85" y2="1">
+<stop stop-color="#28304A"/><stop offset=".65" stop-color="#141826"/><stop offset="1" stop-color="#101320"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#6776fa" stop-opacity=".34"/><stop offset="1" stop-color="#2941a5" stop-opacity="0"/></radialGradient></defs>
+<rect x="98" y="103" rx="185" width="828" height="828" fill="#0d101e" opacity=".16"/>
+<rect x="100" y="100" rx="184" width="824" height="824" fill="url(#space)" stroke="#414960" stroke-width="3"/>
+<circle cx="515" cy="530" r="385" fill="url(#light)"/>
+<use href="#terra" x="157" y="157" width="710" height="710"/>
+</svg>

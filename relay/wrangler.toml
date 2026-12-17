@@ -1,0 +1,14 @@
+name = "terra-relay"
+main = "server/worker.js"
+compatibility_date = "2025-09-01"
+[vars]
+TERRA_RELAY_PATH = "/"
+TERRA_PHONE_CODE = "1"
+
+[[durable_objects.bindings]]
+name = "TERRA_HUB"
+class_name = "TerraHub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TerraHub"]

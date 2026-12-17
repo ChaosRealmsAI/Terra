@@ -1,0 +1,19 @@
+{
+  "name": "terra-mobile",
+  "private": true,
+  "version": "0.7.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "apk": "bash android/package.sh",
+    "test": "node tests/ui.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.59.1"
+  }
+}

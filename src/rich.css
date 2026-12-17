@@ -1,0 +1,25 @@
+.bubble.rich{min-width:0;padding-bottom:6px;max-width:min(86%,652px)}
+.bubble.rich:has(.md-code,.md-table){width:min(86%,580px)}
+.md-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:20px;margin-top:4px}
+.md-foot .stamp{float:none;margin:0 -3px 0 0}
+.md-foot button{color:#9299aa;margin-left:-4px;padding:3px 4px;flex-shrink:0}
+.md-foot button.copied,.copy-prompt.copied{color:var(--mint)}
+@media(max-width:760px){
+  .bubble.rich,.bubble.rich:has(.md-code,.md-table){max-width:calc(100% - 35px)}
+  .bubble.rich:has(.md-code,.md-table){width:calc(100% - 35px)}
+}
+
+@media(min-width:761px){
+  .bubble.rich:has(>.md>ul:last-child){padding-bottom:10px}
+  .bubble.rich>.md>ul:last-child>li:last-child{padding-right:66px}
+  .bubble.rich:has(>.md>ul:last-child) .md-foot{position:absolute;bottom:11px;right:14px;gap:7px}
+  .bubble.rich:has(>.md>ul:last-child) .md-foot button{opacity:0}
+  .bubble.rich:has(>.md>ul:last-child):is(:hover,:focus-within) .md-foot button{opacity:1}
+}
+
+@media(max-height:740px) and (min-width:761px){
+  .dock{padding-bottom:10px}
+  #timeline:has(>.timer-event){--row-gap:7px;padding-block:8px}
+  .bubble.rich:has(>.md>ul:last-child){padding-block:8px}
+  .bubble.rich:has(>.md>ul:last-child) .md-foot{bottom:8px}
+}

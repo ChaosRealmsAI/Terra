@@ -1,0 +1,73 @@
+<div id="app">
+  <div id="shade" hidden></div>
+  <aside id="library" aria-label="会话侧栏">
+    <header class="bar brand">
+      <div class="wordmark"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><use href="#terra"></use></svg>Terra</div>
+      <button class="icon-btn" data-act="left" aria-label="收起会话列表"><i data-i="sidebar"></i></button>
+    </header>
+    <div class="left-controls">
+      <button id="newChat" data-act="new"><i data-i="plus"></i>新建会话<kbd>⌥ N</kbd></button>
+      <div role="tablist" aria-label="会话与周额度" class="side-tabs">
+        <button role="tab" id="chatTab" aria-selected="true" aria-controls="chatPane" data-act="tab" data-id="chat"><i data-i="message"></i>会话</button>
+        <button role="tab" id="quotaTab" aria-selected="false" aria-controls="quotaPane" data-act="tab" data-id="quota" tabindex="-1"><i data-i="gauge"></i>周额度</button>
+      </div>
+    </div>
+    <section id="chatPane" role="tabpanel" aria-labelledby="chatTab">
+      <nav id="conversations" aria-label="会话列表"></nav>
+    </section>
+    <section id="quotaPane" role="tabpanel" aria-labelledby="quotaTab" hidden></section>
+  </aside>
+  <main id="main">
+    <header class="bar room-header">
+      <button data-act="left" class="icon-btn open-left" aria-label="显示会话"><i data-i="sidebar"></i></button>
+      <div class="room-id">
+        <h1 id="roomTitle" class="room-title truncate"></h1>
+        <div class="room-meta"><div id="roomPath" aria-label="工作目录"></div><span id="roomSession"></span></div>
+      </div>
+      <span class="main-status" id="engine"><i data-i="codex"></i>Codex 主线程</span>
+      <div class="tools">
+        <button class="icon-btn open-right" data-act="right" aria-label="展开后台任务与定时任务"><i data-i="layers"></i><span id="liveCount"></span></button>
+      </div>
+    </header>
+    <div id="chat">
+      <div id="timeline" role="log" aria-label="主线程消息" aria-relevant="additions"></div>
+    </div>
+    <div class="dock">
+      <div class="composer">
+        <input type="file" id="files" multiple accept="image/*,.html,.htm,text/html" hidden>
+        <div id="attachments" hidden></div>
+        <textarea placeholder="发消息给 Codex…" id="message" autocomplete="off" rows="1" aria-label="发消息给 Codex"></textarea>
+        <div class="compose-row">
+          <button class="icon-btn attach" data-act="attach" aria-label="添加附件"><i data-i="paperclip"></i></button>
+          <span class="tool-divider"></span>
+          <button class="control" id="model" data-act="model" aria-label="切换模型" aria-haspopup="menu" aria-expanded="false"></button>
+          <button class="control" id="effort" data-act="effort" aria-label="推理等级" aria-haspopup="menu" aria-expanded="false"></button>
+          <button class="control" id="fast" data-act="fast" role="switch" aria-label="Fast" aria-checked="false"><i data-i="bolt"></i>Fast<span class="fast-track" aria-hidden="true"></span></button>
+          <button id="send" data-act="send" aria-label="发送消息" title="发送消息  ↵"><i data-i="send"></i></button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <aside id="inspector" aria-label="后台任务与定时任务">
+    <header class="bar task-head">
+      <i data-i="layers"></i><h2 id="taskHeading">后台任务</h2>
+      <button class="icon-btn" data-act="right" aria-label="收起侧栏"><i data-i="sidebar-right"></i></button>
+    </header>
+    <div id="rightScroll">
+      <section id="taskPane" aria-labelledby="taskHeading">
+        <div id="overview">
+          <canvas id="wave" aria-hidden="true"></canvas>
+          <div id="counts" aria-label="任务概况"></div>
+        </div>
+        <div id="tasks" aria-label="任务列表"></div>
+      </section>
+      <section id="schedulePane" aria-labelledby="scheduleHeading">
+        <header><i data-i="clock"></i><h2 id="scheduleHeading">定时任务</h2><span id="scheduleCount"></span></header>
+        <div id="scheduleList"></div>
+      </section>
+    </div>
+  </aside>
+</div>
+<div id="popover" role="menu" hidden></div>
+<dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+<dialog id="artViewer" aria-labelledby="artTitle"></dialog>

@@ -1,0 +1,111 @@
+<dialog id="relay-panel" aria-labelledby="relay-heading">
+  <div class="dialog-header">
+    <h2 id="relay-heading">设置</h2>
+    <button type="button" class="icon-btn" id="relay-close" aria-label="关闭中继设置">
+      <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+    </button>
+  </div>
+  <div class="dialog-content">
+    <label class="language-row" for="ui-language">
+      语言
+      <select id="ui-language" aria-label="语言">
+        <option value="en" lang="en">English</option>
+        <option value="zh-CN" lang="zh-CN">简体中文</option>
+      </select>
+    </label>
+    <div class="relay-sections">
+      <button id="relay-config-tab" type="button" aria-pressed="true">手机与中继</button>
+      <button id="relay-chat-tab" type="button" aria-pressed="false">手机消息<b hidden></b></button>
+    </div>
+    <section id="relay-connection">
+      <div class="relay-path" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24">
+          <rect x="3.5" y="3.5" width="17" height="13" rx="2.5" />
+          <path d="M2 20h20" />
+        </svg>
+        <i></i><span>加密中继</span><i></i>
+        <svg class="icon" viewBox="0 0 24 24">
+          <rect x="6" y="2" width="12" height="20" rx="3" />
+          <path d="M11 18.5h2" />
+        </svg>
+      </div>
+      <form id="relay-settings" autocomplete="off">
+        <div class="relay-address">
+          <label
+            >中继地址<input
+              id="relay-url"
+              type="url"
+              spellcheck="false"
+              autocomplete="off"
+              placeholder="wss://你的域名/可选路径"
+              maxlength="512"
+              required
+          /></label>
+          <button type="button" id="relay-save">保存地址</button>
+        </div>
+        <div id="relay-profile" hidden>
+          <span>使用本机接入密钥</span><button type="button" id="relay-custom">手动填写</button>
+        </div>
+        <label id="relay-key-row"
+          >接入密钥<input
+            id="relay-key"
+            type="password"
+            placeholder="由中继管理员提供"
+            autocomplete="off"
+            maxlength="128"
+            required
+        /></label>
+        <div class="hint" id="relay-guidance">中继由电脑配置。手机只需输入六位配对码。</div>
+        <div id="relay-tip" role="status"></div>
+        <div class="relay-buttons">
+          <button type="button" id="relay-test">测试连接</button>
+          <button type="submit" id="relay-create" class="emphasis">生成配对码</button>
+        </div>
+        <div class="relay-links">
+          <button type="button" id="relay-default" hidden>使用本机配置</button>
+          <button type="button" id="relay-clear">清除设置</button>
+        </div>
+      </form>
+      <div id="relay-live" hidden>
+        <h3 id="relay-title" role="status"></h3>
+        <output id="relay-code"></output>
+        <p id="relay-help"></p>
+        <p id="relay-expiry" hidden class="hint"></p>
+        <div id="relay-grant" hidden>
+          <label
+            >会话权限<select id="relay-permission">
+              <option value="manage">同步操作 · 收发、参数、任务和审批</option>
+              <option value="send">查看会话、任务并向 AI 发消息</option>
+              <option value="read">只读会话和任务</option>
+            </select></label
+          >
+          <p class="hint" id="relay-risk">手机可以更改会话参数、收发附件、停止任务并批准电脑上的执行请求。仅授权自己的设备。</p>
+        </div>
+        <span id="relay-endpoint"></span>
+        <div class="relay-buttons">
+          <button id="relay-cancel">取消</button>
+          <button id="relay-check" hidden class="emphasis">一致，允许配对</button>
+          <button id="relay-probe" hidden class="emphasis">测试往返</button>
+        </div>
+        <button type="button" id="relay-view" hidden>打开手机消息</button>
+      </div>
+    </section>
+    <section id="relay-conversation" hidden>
+      <div class="relay-caption"><span id="relay-caption-status"></span><span>仅此配对期间可见</span></div>
+      <div id="relay-history" role="log" aria-label="手机与电脑的消息" aria-live="polite"></div>
+      <form id="relay-compose" autocomplete="off">
+        <textarea
+          id="relay-input"
+          maxlength="2000"
+          rows="1"
+          placeholder="发消息给手机…"
+          aria-label="发消息给手机"
+        ></textarea>
+        <button type="submit" id="relay-send" aria-label="发送到手机">
+          <svg class="icon" aria-hidden="true"><use href="#i-send" /></svg>
+        </button>
+      </form>
+      <div role="status" id="relay-notice"></div>
+    </section>
+  </div>
+</dialog>

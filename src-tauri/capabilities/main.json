@@ -1,0 +1,6 @@
+{
+  "identifier":"main",
+  "description":"The local Terra window can subscribe to the native event stream and drag its title bar.",
+  "windows":["main"],
+  "permissions":["core:event:allow-listen","core:event:allow-unlisten","core:window:allow-start-dragging","core:window:allow-toggle-maximize"]
+}
